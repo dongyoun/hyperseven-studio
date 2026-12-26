@@ -1,0 +1,42 @@
+# HyperSeven Studio
+
+Music production for macOS. Ask the AI app you already use for a song and it writes notes on instruments. Open the song in the app and shape every note, sound and level.
+
+**[Product page](https://hypersevenlabs.com/en/studio)** · **[Download](https://github.com/dongyoun/hyperseven-studio/releases/latest)** · **[Guide for AI agents](https://hypersevenlabs.com/studio/agents.md)** · [한국어](https://hypersevenlabs.com/studio) · [日本語](https://hypersevenlabs.com/ja/studio)
+
+- 93 instruments, 22 of them recorded from real ones: pianos, an electric piano, basses, guitars, strings, a cello, horns, a trumpet, a flute, vibraphone, thumb piano, drum kits and hand percussion
+- Piano roll, chord pads, pedal, bends, moving controls, tempo changes, and meters such as 3/4, 6/8 and 7/8
+- Tape on every track, six-band EQ, group effects and a finish for the whole song
+- Export the song, separate tracks, MIDI or the whole project folder
+- The songs you make are yours to release and sell
+
+## Files
+
+| File | For |
+|---|---|
+| `HyperSeven-Studio-<version>.dmg` | macOS 15 or later, Apple silicon and Intel. Allow about 3 GB of free space |
+| `HyperSeven-Studio-Tool-<version>-linux.tar.xz` | Linux, arm64 and x86-64. The command line and MCP server with the same instruments, no app window |
+| `SHA256SUMS.txt` | Checksums |
+
+The current version, addresses, sizes and checksums are also at <https://hypersevenlabs.com/latest-studio.json>.
+
+## For AI agents
+
+The app contains a command line, `hsstudio`, that also serves MCP over standard input and output.
+
+```json
+{ "mcpServers": { "hyperseven-studio": {
+  "command": "/Applications/HyperSeven Studio.app/Contents/Helpers/hsstudio", "args": ["mcp"] } } }
+```
+
+On Linux, unpack the archive and use the path of `hyperseven-studio-tool/hsstudio`. `hsstudio guide` prints the whole notation on one page. Installation, a first song and the rules are in the [guide](https://hypersevenlabs.com/studio/agents.md).
+
+## Terms and credits
+
+This repository holds the releases, not the source. Use of the app follows the [terms](https://hypersevenlabs.com/en/terms). The sound files of the instruments, loops and example songs may be used in your music, but not taken out and shared as a sound library.
+
+Electric piano samples are from [jRhodes3d](https://github.com/sfzinstruments/jlearman.jRhodes3d) by Jeff Learman ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)). The other recorded instruments come from CC0 recordings, listed with their authors in the app and in `Recorded-Notice.txt`.
+
+Problems and ideas: [Issues](https://github.com/dongyoun/hyperseven-studio/issues) or hypersevenlabs@gmail.com
+
+© 2026 HyperSeven Labs

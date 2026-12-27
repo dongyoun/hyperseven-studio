@@ -4,7 +4,7 @@ Music production for macOS. Ask the AI app you already use for a song and it wri
 
 **[Product page](https://hypersevenlabs.com/en/studio)** · **[Download](https://github.com/dongyoun/hyperseven-studio/releases/latest)** · **[Guide for AI agents](https://hypersevenlabs.com/studio/agents.md)** · [한국어](https://hypersevenlabs.com/studio) · [日本語](https://hypersevenlabs.com/ja/studio)
 
-- 93 instruments, 22 of them recorded from real ones: pianos, an electric piano, basses, guitars, strings, a cello, horns, a trumpet, a flute, vibraphone, thumb piano, drum kits and hand percussion
+- 98 instruments, 27 of them recorded from real ones: pianos, an electric piano, a pipe organ, basses, a double bass, guitars, strings, a cello, horns, a trumpet, a tenor saxophone, a flute, a low voice on "ah", vibraphone, thumb piano, drum kits and hand percussion
 - Piano roll, chord pads, pedal, bends, moving controls, tempo changes, and meters such as 3/4, 6/8 and 7/8
 - Tape on every track, six-band EQ, group effects and a finish for the whole song
 - Export the song, separate tracks, MIDI or the whole project folder
@@ -14,7 +14,8 @@ Music production for macOS. Ask the AI app you already use for a song and it wri
 
 | File | For |
 |---|---|
-| `HyperSeven-Studio-<version>.dmg` | macOS 15 or later, Apple silicon and Intel. Allow about 3 GB of free space |
+| `HyperSeven-Studio-<version>.dmg` | macOS 15 or later, Apple silicon and Intel. Allow about 4 GB of free space |
+| `HyperSeven-Studio-<version>-update.zip` | The Update button in the app downloads this. It holds only the changed files, so use the `.dmg` to install |
 | `HyperSeven-Studio-Tool-<version>-linux.tar.xz` | Linux, arm64 and x86-64. The command line and MCP server with the same instruments, no app window |
 | `SHA256SUMS.txt` | Checksums |
 
